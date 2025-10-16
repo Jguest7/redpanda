@@ -9,7 +9,7 @@ default = []
 unstable = []
 
 [dependencies]
-tokio = { version = "1.21.2", features = ["full"] }
+tokio = { version = "1.43.1", features = ["full"] }
 log = "0.4.17"
 env_logger = "0.9.1"
 bincode = { version = "2.0.0-rc.2", features = ["serde"] }
